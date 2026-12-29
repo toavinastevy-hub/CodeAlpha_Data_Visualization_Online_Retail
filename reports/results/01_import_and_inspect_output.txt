@@ -1,0 +1,51 @@
+[1] 541909      8
+Rows: 541,909
+Columns: 8
+$ InvoiceNo   <chr> "536365", "536365", "536365", "536365", "536365", "536365"~
+$ StockCode   <chr> "85123A", "71053", "84406B", "84029G", "84029E", "22752", ~
+$ Description <chr> "WHITE HANGING HEART T-LIGHT HOLDER", "WHITE METAL LANTERN~
+$ Quantity    <dbl> 6, 6, 8, 6, 6, 2, 6, 6, 6, 32, 6, 6, 8, 6, 6, 3, 2, 3, 3, ~
+$ InvoiceDate <dttm> 2010-12-01 08:26:00, 2010-12-01 08:26:00, 2010-12-01 08:2~
+$ UnitPrice   <dbl> 2.55, 3.39, 2.75, 3.39, 3.39, 7.65, 4.25, 1.85, 1.85, 1.69~
+$ CustomerID  <dbl> 17850, 17850, 17850, 17850, 17850, 17850, 17850, 17850, 17~
+$ Country     <chr> "United Kingdom", "United Kingdom", "United Kingdom", "Uni~
+  InvoiceNo   StockCode Description    Quantity InvoiceDate   UnitPrice 
+          0           0        1454           0           0           0 
+ CustomerID     Country 
+     135080           0 
+[1] "2010-12-01 08:26:00 UTC" "2011-12-09 12:50:00 UTC"
+[1] 9288
+[1] 10624
+[1] 2517
+[1] 5268
+[1] 25900
+[1] 4372
+[1] 4070
+[1] 38
+# A tibble: 8 x 3
+  Country             n percent
+  <chr>           <int>   <dbl>
+1 United Kingdom 495478    91.4
+2 Germany          9495     1.8
+3 France           8557     1.6
+4 EIRE             8196     1.5
+5 Spain            2533     0.5
+6 Netherlands      2371     0.4
+7 Belgium          2069     0.4
+8 Switzerland      2002     0.4
+# A tibble: 13 x 2
+   month       n
+   <chr>   <int>
+ 1 2010-12 42481
+ 2 2011-01 35147
+ 3 2011-02 27707
+ 4 2011-03 36748
+ 5 2011-04 29916
+ 6 2011-05 37030
+ 7 2011-06 36874
+ 8 2011-07 39518
+ 9 2011-08 35284
+10 2011-09 50226
+11 2011-10 60742
+12 2011-11 84711
+13 2011-12 25525

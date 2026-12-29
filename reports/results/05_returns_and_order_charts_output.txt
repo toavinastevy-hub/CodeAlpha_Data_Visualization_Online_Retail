@@ -1,0 +1,25 @@
+Overall return rate: 2.31 %
+Largest return invoice: C550456 | value: 22998 | share of that month's returns: 69 % | month rate without it: 2 %
+Median return invoice value: 15 
+Return rate excluding invoices of 5,000 or more: 1.99 %
+# A tibble: 13 x 3
+   month      return_rate bar_type        
+   <date>           <dbl> <chr>           
+ 1 2010-12-01        2.26 Normal          
+ 2 2011-01-01        2.42 Normal          
+ 3 2011-02-01        1.64 Normal          
+ 4 2011-03-01        1.52 Normal          
+ 5 2011-04-01        6.46 Spike           
+ 6 2011-05-01        1.21 Normal          
+ 7 2011-06-01        1.96 Normal          
+ 8 2011-07-01        1.66 Normal          
+ 9 2011-08-01        3.17 Normal          
+10 2011-09-01        1.65 Normal          
+11 2011-10-01        3.77 Normal          
+12 2011-11-01        1.72 Normal          
+13 2011-12-01        1.26 Incomplete month
+
+Orders: 19770 | median: 302.2 | mean: 503.9 
+Orders of 1000 or more: 1739 ( 8.8 % of orders) = 45.1 % of revenue
+
+Charts saved in visualizations/

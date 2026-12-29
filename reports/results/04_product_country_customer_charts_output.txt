@@ -1,0 +1,38 @@
+Products: 3899 
+Top 10 products share of revenue: 8.1 %
+Top 20% of products share of revenue: 78.2 %
+# A tibble: 10 x 5
+   StockCode revenue units product                            share_pct
+   <chr>       <dbl> <dbl> <chr>                                  <dbl>
+ 1 22423      174157 13851 REGENCY CAKESTAND 3 TIER                1.75
+ 2 85123A     104463 37641 WHITE HANGING HEART T-LIGHT HOLDER      1.05
+ 3 47566       99445 18283 PARTY BUNTING                           1   
+ 4 85099B      94160 48371 JUMBO BAG RED RETROSPOT                 0.95
+ 5 23084       66870 30739 RABBIT NIGHT LIGHT                      0.67
+ 6 22086       64876 19329 PAPER CHAIN KIT 50'S CHRISTMAS          0.65
+ 7 84879       58928 36362 ASSORTED COLOUR BIRD ORNAMENT           0.59
+ 8 79321       54096 10302 CHILLI LIGHTS                           0.54
+ 9 22197       51334 56898 POPCORN HOLDER                          0.52
+10 23298       43148  8466 SPOTTY BUNTING                          0.43
+
+UK share of revenue: 84.7 % | non-UK: 15.3 % across 37 countries
+# A tibble: 10 x 4
+   Country     revenue customers share_pct
+   <chr>         <dbl>     <int>     <dbl>
+ 1 Netherlands  283889         9       2.8
+ 2 Ireland      270851         3       2.7
+ 3 Germany      205381        94       2.1
+ 4 France       184493        87       1.9
+ 5 Australia    138104         9       1.4
+ 6 Spain         55707        30       0.6
+ 7 Switzerland   53066        21       0.5
+ 8 Japan         37416         8       0.4
+ 9 Belgium       36927        25       0.4
+10 Sweden        36829         8       0.4
+
+Customers with an ID: 4333 | share of all revenue: 84.8 %
+Top 1% share: 30.5 | top 10%: 60.2 | top 20%: 73.8 | top 50%: 91.9 
+Median customer revenue: 661 | mean: 1951 
+Customers with only one invoice: 1505 ( 34.7 %)
+
+Charts saved in visualizations/

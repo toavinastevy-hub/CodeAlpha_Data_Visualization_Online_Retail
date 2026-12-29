@@ -1,0 +1,16 @@
+                                                   step rows_removed rows_left
+1                                              Raw data            0    541909
+2                           Remove exact duplicate rows         5268    536641
+3         Sales: remove zero/negative quantity or price         2512    524878
+4 Sales: remove non-product lines (postage, fees, etc.)         2374    522504
+5       Sales: remove 3 orders cancelled within minutes            3    522501
+
+Sales rows: 522501 | Return rows: 8666 
+Total sales revenue (GBP): 9,962,198 
+Total returned value (GBP): 230,248 
+Invoices: 19770 | Customers: 4333 | Products: 3899 | Countries: 38 
+Sales rows without CustomerID: 131354 ( 25.1 %) 
+Revenue from rows without CustomerID (GBP): 1,509,593 
+Missing Description in sales: 0 
+Date range: 2010-12-01 to 2011-12-09 
+Weekdays present: Monday, Tuesday, Wednesday, Thursday, Friday, Sunday 

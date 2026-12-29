@@ -1,0 +1,6 @@
+step,rows_removed,rows_left
+Raw data,0,541909
+Remove exact duplicate rows,5268,536641
+Sales: remove zero/negative quantity or price,2512,524878
+"Sales: remove non-product lines (postage, fees, etc.)",2374,522504
+Sales: remove 3 orders cancelled within minutes,3,522501

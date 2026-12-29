@@ -1,0 +1,43 @@
+# A tibble: 13 x 4
+   month      revenue invoices partial
+   <date>       <dbl>    <int> <lgl>  
+ 1 2010-12-01  775572     1550 FALSE  
+ 2 2011-01-01  593178     1080 FALSE  
+ 3 2011-02-01  507783     1093 FALSE  
+ 4 2011-03-01  689708     1440 FALSE  
+ 5 2011-04-01  515355     1235 FALSE  
+ 6 2011-05-01  739914     1668 FALSE  
+ 7 2011-06-01  698589     1524 FALSE  
+ 8 2011-07-01  688145     1452 FALSE  
+ 9 2011-08-01  724197     1339 FALSE  
+10 2011-09-01 1028314     1818 FALSE  
+11 2011-10-01 1103311     2005 FALSE  
+12 2011-11-01 1452113     2751 FALSE  
+13 2011-12-01  446018      815 TRUE   
+# A tibble: 2 x 2
+   year revenue
+  <dbl>   <dbl>
+1  2010  407989
+2  2011  446018
+Sep-Nov share of Jan-Nov 2011 revenue: 41 %
+# A tibble: 6 x 2
+  weekday   trading_days
+  <ord>            <int>
+1 Monday              47
+2 Tuesday             52
+3 Wednesday           53
+4 Thursday            53
+5 Friday              50
+6 Sunday              50
+Share of revenue between 10:00 and 15:59: 75.4 %
+# A tibble: 6 x 5
+  weekday   revenue trading_days avg_per_trading_day share_of_revenue_pct
+  <ord>       <dbl>        <int>               <dbl>                <dbl>
+1 Monday    1682764           47               35803                 16.9
+2 Tuesday   2007733           52               38610                 20.2
+3 Wednesday 1782236           53               33627                 17.9
+4 Thursday  2131558           53               40218                 21.4
+5 Friday    1559594           50               31192                 15.7
+6 Sunday     798312           50               15966                  8  
+
+Charts saved in visualizations/
